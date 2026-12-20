@@ -30,7 +30,7 @@ microsoft-rag/
 │   ├── 📄 teknik_kilavuz_muzik.md
 │   ├── 📄 urun_sss_foundry.txt
 │   └── 📄 yazilim_kilavuzu_python.txt
-└── 🗄️ rag_database.db           # ingest.py'nin oluşturduğu SQLite veritabanı
+└── 🗄️ rag_database.db           # ingest.py'nin oluşturduğu SQLite veritabanı (repoda yok)
 ```
 
 ---

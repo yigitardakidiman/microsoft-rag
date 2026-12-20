@@ -30,7 +30,7 @@ microsoft-rag/
 │   ├── 📄 teknik_kilavuz_muzik.md
 │   ├── 📄 urun_sss_foundry.txt
 │   └── 📄 yazilim_kilavuzu_python.txt
-└── 🗄️ rag_database.db           # SQLite database created by ingest.py
+└── 🗄️ rag_database.db           # SQLite database created by ingest.py (not committed)
 ```
 
 ---
