@@ -4,7 +4,7 @@
 
 Bu proje, **Microsoft Foundry Local** ve **RAG (Retrieval-Augmented Generation)** kalıbı kullanılarak geliştirilmiş, tamamen internetsiz (offline) çalışan yerel bir soru-cevap asistanıdır.
 
-Kullanıcıların kendi belgelerinden (örneğin `.txt` formatındaki ders notları, kılavuzlar veya SSS dokümanları) bilgi çekerek, bulut servislerine ihtiyaç duymadan cihaz üzerinde çalışan yapay zeka modelleriyle doğru ve kaynak atıflı (cited) yanıtlar üretmesini sağlar.
+Kullanıcıların kendi belgelerinden (örneğin `.txt` veya `.md` formatındaki ders notları, kılavuzlar veya SSS dokümanları) bilgi çekerek, bulut servislerine ihtiyaç duymadan cihaz üzerinde çalışan yapay zeka modelleriyle doğru ve kaynak atıflı (cited) yanıtlar üretmesini sağlar.
 
 ---
 
@@ -20,14 +20,17 @@ microsoft-rag/
 │   ├── ⚙️ foundry_client.py     # Foundry Local API istemci bağlantısı
 │   ├── 🗄️ database.py           # SQLite veritabanı ve metadata yönetimi
 │   ├── 🔄 ingest.py             # Metin parçalama ve vektörleştirme
-│   ├── 🔍 retrieval.py          # Kosinüs benzerliği ile vektör arama (Threshold: 0.45)
+│   ├── 🔍 retrieval.py          # Kosinüs benzerliği ile vektör arama (Threshold: 0.58)
 │   ├── 🖥️ app.py                # Streamlit Web Arayüzü
 │   ├── 🖥️ main.py               # Terminal CLI Arayüzü
 │   └── 🧪 test_rag.py           # Otomatik test ve değerlendirme betiği
-├── 📁 data/                     # RAG için kaynak .txt belgeleri
-│   └── 📄 sample.txt
-└── 📁 docs/                     # Müfredat ve plan belgeleri
-    └── 📄 Summer School Foundry Local Plan.pdf
+├── 📁 data/                     # RAG için kaynak .txt / .md belgeleri
+│   ├── 📄 genel_muzik_bilgileri.md
+│   ├── 📄 kurs_notlari_ai.md
+│   ├── 📄 teknik_kilavuz_muzik.md
+│   ├── 📄 urun_sss_foundry.txt
+│   └── 📄 yazilim_kilavuzu_python.txt
+└── 🗄️ rag_database.db           # ingest.py'nin oluşturduğu SQLite veritabanı
 ```
 
 ---

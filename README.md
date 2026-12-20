@@ -4,7 +4,7 @@
 
 This project is a local question-answering assistant built with **Microsoft Foundry Local** and the **RAG (Retrieval-Augmented Generation)** pattern. It runs fully offline, with no internet connection.
 
-It pulls information from your own documents (for example lecture notes, guides or FAQ documents in `.txt` format) and uses AI models running on your device to produce accurate, cited answers without relying on cloud services.
+It pulls information from your own documents (for example lecture notes, guides or FAQ documents in `.txt` or `.md` format) and uses AI models running on your device to produce accurate, cited answers without relying on cloud services.
 
 ---
 
@@ -20,14 +20,17 @@ microsoft-rag/
 │   ├── ⚙️ foundry_client.py     # Foundry Local API client connection
 │   ├── 🗄️ database.py           # SQLite database and metadata management
 │   ├── 🔄 ingest.py             # Text chunking and vectorization
-│   ├── 🔍 retrieval.py          # Vector search with cosine similarity (Threshold: 0.45)
+│   ├── 🔍 retrieval.py          # Vector search with cosine similarity (Threshold: 0.58)
 │   ├── 🖥️ app.py                # Streamlit web interface
 │   ├── 🖥️ main.py               # Terminal CLI interface
 │   └── 🧪 test_rag.py           # Automated test and evaluation script
-├── 📁 data/                     # Source .txt documents for RAG
-│   └── 📄 sample.txt
-└── 📁 docs/                     # Curriculum and planning documents
-    └── 📄 Summer School Foundry Local Plan.pdf
+├── 📁 data/                     # Source .txt / .md documents for RAG
+│   ├── 📄 genel_muzik_bilgileri.md
+│   ├── 📄 kurs_notlari_ai.md
+│   ├── 📄 teknik_kilavuz_muzik.md
+│   ├── 📄 urun_sss_foundry.txt
+│   └── 📄 yazilim_kilavuzu_python.txt
+└── 🗄️ rag_database.db           # SQLite database created by ingest.py
 ```
 
 ---
